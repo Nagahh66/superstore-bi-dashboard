@@ -1,8 +1,8 @@
-# 📊 Superstore Executive BI Dashboard
+# Superstore Executive BI Dashboard
 
 An interactive business-intelligence app built with **Streamlit** and **Plotly** on the Superstore retail dataset.
 
-**Live app:** _paste your Streamlit Community Cloud URL here_
+**Live app:** [https://superstore-bi-dashboard-qbyzzxp5n6maswi5epupnz.streamlit.app/](https://superstore-bi-dashboard-qbyzzxp5n6maswi5epupnz.streamlit.app/)
 
 ## Features
 - **4 sidebar filters** (year range, region, category, segment) plus a margin target input, with empty-state handling
